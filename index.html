@@ -75,7 +75,13 @@ import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase
 import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {getFirestore,doc,setDoc,getDoc,collection,query,where,onSnapshot} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 // Paste your Firebase web app config here (Project settings > Your apps)
-const FIREBASE={apiKey:"YOUR_API_KEY",authDomain:"YOUR_PROJECT.firebaseapp.com",projectId:"YOUR_PROJECT",appId:"YOUR_APP_ID"};
+const FIREBASE={apiKey: "AIzaSyCKK5M_p_Qa2MNs6fyW0_J3wXIxyI4rtmo",
+  authDomain: "inanattempttocodeawebformyfri.firebaseapp.com",
+  projectId: "inanattempttocodeawebformyfri",
+  storageBucket: "inanattempttocodeawebformyfri.firebasestorage.app",
+  messagingSenderId: "1054498249753",
+  appId: "1:1054498249753:web:a3ac148d176b239e075e88",
+  measurementId: "G-LWML3WPB9T"};
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const S={mode:'ielts',task:'task1',me:null,partner:null,mySub:null,theirSub:null,theirRev:null,hist:[]};
